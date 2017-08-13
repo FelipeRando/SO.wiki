@@ -30,3 +30,9 @@ monitora várias entradas que afetam a execução de processos, mudando os model
 de computadores do ambiente, e assim afetando as saídas, dentro de um período 
 de tempo garantido (normalmente < 1 segundo).
 ```
+### Sistemas Distribuídos
+```
+Sistema menos autônomo (depende de outros computadores)
+Os diferentes SO existentes em cada computador interagem de tal forma que 
+aparenta existir apenas um SO controlando
+```
