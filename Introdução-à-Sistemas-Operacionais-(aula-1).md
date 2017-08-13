@@ -22,3 +22,11 @@ Os dados usados pelo programa não podem ser modificados enquanto o programa
 está sendo executado. 
 Qualquer erro no programa ou nos dados significa começar tudo novamente. 
 ```
+
+#### Tempo Real
+```
+Principalmente usado em controle de processos, telecomunicações, etc. O SO 
+monitora várias entradas que afetam a execução de processos, mudando os modelos 
+de computadores do ambiente, e assim afetando as saídas, dentro de um período 
+de tempo garantido (normalmente < 1 segundo).
+```
