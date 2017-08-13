@@ -16,5 +16,8 @@ Sistemas operacionais são divididos em categorias que definem as suas caracter�
 
 ``` 
 BATCH (em LOTE)
-O tipo mais antigo de SO permite só um programa ser executado de cada vez. O programa que é carregado no computador é executado completamente. Os dados usados pelo programa não podem ser modificados enquanto o programa está sendo executado. Qualquer erro no programa ou nos dados significa começar tudo novamente. 
+O tipo mais antigo de SO permite só um programa ser executado de cada vez. 
+O programa que é carregado no computador é executado completamente. 
+Os dados usados pelo programa não podem ser modificados enquanto o programa está sendo executado. 
+Qualquer erro no programa ou nos dados significa começar tudo novamente. 
 ```
